@@ -13,10 +13,7 @@ in the last two words.
 
 import os
 
-LINE = (
-    "Apologies \u2014 my overnight update rolled back twice, "
-    "then rebooted me straight into Tuesday."
-)
+LINE = "Sorry I'm late — I hallucinated a shortcut."
 
 
 def main() -> None:
